@@ -1,6 +1,6 @@
 --[[
-    Nex.ware — In Development Notice
-    Telegram: t.me/nexware222
+ t.me/nexware222 
+  ^следить за разработкой чита
 ]]
 
 local TweenService = game:GetService("TweenService")
